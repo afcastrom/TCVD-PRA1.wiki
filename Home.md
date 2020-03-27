@@ -8,16 +8,39 @@ Existen muchas Webs de compra/venta de vehículos; se ha elegido esta porque es 
 
 Punto 2
 
-Título Dataset: Precios de venta de coches de un modelo/version concreta
+Título Dataset: Precios de venta de coches de un modelo/versión concreta
 
 Punto 3
 
-Listado de vehículos correspondiente al mismo fabricante/modelo/version que el nuestro y su precio de venta.
+Listado de vehículos a partir de parámetros de entrada: marca/modelo/versión.
+
+Punto 4 
+
+Esquema ....
+
+Punto 5
+
+Tabla con los siguientes campos : 
+(la idea es extraer todos los pcon scrip osibles ... )
+
+ * Fecha extracción datos
+ * Precio: PVP de vehículo al contado
+ * Año: Año/mes de la matriculación
+ * Marca: Fabricante del vehículo
+ * modelo: Modelo 
+ * Versión: Versión detallada del vehículo
+ * Combustible: Gasolina, diésel, eléctrico 
+ * Kilómetros: Kilómetros recorridos
+ * Tipo vendedor: Particular o privado
+ * Origen: Lugar donde se encuentra el vehículo
+ * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
+ * Link directo a anuncio.   
+
+Periodo de extracción de datos semanal ...?
+
+Método de extracción con script de Python y almacenamiento local en ficheros csv.
 
 
-
-
-Campos potencialmente útiles que influyen en el precio del vehículo: 
-Precio, Año, Fabricante, modelo, versión, combustible, cambio, 
+Punto 7
 
 
