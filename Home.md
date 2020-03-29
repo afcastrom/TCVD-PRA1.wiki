@@ -6,6 +6,9 @@ Existen muchas Webs de compra/venta de vehículos; se ha elegido esta porque es 
 
 `Allow: /home/index/offer.asp`
 
+Google nos dice que este site tiene mas de 6.6 millones de links.
+
+
 Punto 2
 
 Título Dataset: Precios de venta de coches de un modelo/versión concreta
@@ -39,6 +42,32 @@ Tabla con los siguientes campos :
 Periodo de extracción de datos semanal ...?
 
 Método de extracción con script de Python y almacenamiento local en ficheros csv.
+
+Punto 6
+
+La consulta 'whois' a esta web, no nos proporciona información.
+
+`>>> print(whois.whois('https://www.autoscout24.es'))
+{
+  "emails": null,
+  "state": null,
+  "status": null,
+  "country": null,
+  "domain_name": null,
+  "creation_date": null,
+  "registrar": null,
+  "dnssec": null,
+  "updated_date": null,
+  "name_servers": null,
+  "expiration_date": null,
+  "whois_server": null,
+  "referral_url": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "zipcode": null,
+  "name": null
+}`
 
 
 Punto 7
