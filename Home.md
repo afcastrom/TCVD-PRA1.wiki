@@ -43,4 +43,8 @@ Método de extracción con script de Python y almacenamiento local en ficheros c
 
 Punto 7
 
+Nos permite ver cuántos vehículos y en qué rango de precios se mueven los semejantes al nuestro. 
+
+Esto nos permitirá saber en que rango de precios de venta se encuentra nuestro vehículo
+
 
