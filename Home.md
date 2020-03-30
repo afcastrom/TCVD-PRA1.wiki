@@ -42,18 +42,19 @@ La idea es extraer todos los datos relevantes para una futura venta del vehícul
 
 Se generará un fichero .csv con los siguientes campos: 
 
- * **Fecha extracción datos**
- * **Precio**: PVP de vehículo al contado
- * **Año**: Año/mes de la matriculación
- * **Marca**: Fabricante del vehículo
- * **modelo**: Modelo 
- * Versión: Versión detallada del vehículo
- * Combustible: Gasolina, diésel, eléctrico 
- * **Kilómetros**: Kilómetros recorridos
- * Tipo vendedor: Particular o privado
- * Origen: Lugar donde se encuentra el vehículo
- * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
- * Link directo a anuncio.   
+* * * * * * * *  * **Fecha extracción datos**
+* * * * * * * *  * **Precio**: PVP de vehículo al contado
+* * * * * * * *  * **Año**: Año/mes de la matriculación
+* * * * * * * *  * **Marca**: Fabricante del vehículo
+* * * * * * * *  * **modelo**: Modelo 
+* * * * * * * *  * Versión: Versión detallada del vehículo
+* * * * * * * *  * Combustible: Gasolina, diésel, eléctrico 
+* * * * * * * *  * **Kilómetros**: Kilómetros recorridos
+* * * * * * * *  * Tipo vendedor: Particular o privado
+* * * * * * * *  * Origen: Lugar donde se encuentra el vehículo
+* * * * * * * *  * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
+* * * * * * * *  * Link directo a anuncio.   
+
 
 Periocidad de extracción: semanal.
 
