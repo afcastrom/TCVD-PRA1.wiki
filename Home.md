@@ -1,8 +1,10 @@
 Página de scraping https://www.autoscout24.es/
 
-Punto 1
+******Punto 1******
+****Contexto****
+El objetivo de esta práctica, es generar un fichero que contiene los datos de coches anunciados en una web de segundo mano, con el fin de aportar más información a un posible vendedor, sobre un modelo similar al que se requiere vender.
 
-Existen muchas Webs de compra/venta de vehículos; se ha elegido esta porque permite Web scraping. 
+Existen muchas Webs de compra/venta de vehículos; se ha elegido ésta, porque permite Web scraping. 
 En su fichero robots.txt (anexado) se indica :
 
 `Allow: /home/index/offer.asp`
