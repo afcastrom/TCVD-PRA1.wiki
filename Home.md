@@ -4,7 +4,7 @@
 
 ### Contexto
 
-El integrante del equipo, Toni Castro, estaba interesado en vender su actual coche y se le ocurrió realizar web scraping a una página de compra/venta de coches,con el objetivo decaptar los datos de vehículos similares y poder extraer información útil para su venta. 
+El integrante del equipo, Toni Castro, estaba interesado en vender su actual coche y se le ocurrió realizar web scraping a una página de compra/venta de coches,con el objetivo de captar los datos de vehículos similares y poder extraer información útil para su venta. 
 
 Por este motivo, el fin de presente práctica, es generar un fichero, que contiene los datos de coches anunciados en una web de segundo mano, para aportar información a un posible vendedor,siendo el input, el modelo del coche que se desea vender.
 
