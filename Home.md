@@ -17,7 +17,7 @@ En su fichero robots.txt (anexado) se indica :
 Cómo comentario, Google nos dice que este site tiene mas de 6.6 millones de links.
 
 
-## Punto 1 
+## Punto 2 
 
 ### Título Dataset
 
@@ -25,7 +25,9 @@ Características de venta de coches de un modelo/versión concreta
 
 ## Punto 3
 
-Listado de vehículos a partir de parámetros de entrada: marca/modelo/versión.
+Descripcion del dataset### 
+
+Listado de atributos de vehículos anunciados para su venta, a partir de parámetros de entrada: marca/modelo/versión.
 
 ## Punto 4 
 
@@ -88,7 +90,9 @@ La consulta 'whois' a esta web, no nos proporciona información.
 
 ## Punto 7
 
+### Inspiración
+
 Nos permite tener información sobre vehículos semenjantes al nuestro y en qué rango de precios se mueven. 
-Esto nos permitirá saber cuanta oferta de ese modelo hay, en que rango de precios de venta se encuentra, en que zona hay mas o menos Oferta ....
+Esto nos permitirá saber cuanta oferta de ese modelo hay, en que rango de precios de venta se encuentra, en que zona hay mas o menos oferta.
 
 
