@@ -2,11 +2,12 @@ Página de scraping https://www.autoscout24.es/
 
 Punto 1
 
-Existen muchas Webs de compra/venta de vehículos; se ha elegido esta porque es una de las que acepta Web scraping. En su fichero robots.txt (anexado) se indica :
+Existen muchas Webs de compra/venta de vehículos; se ha elegido esta porque permite Web scraping. 
+En su fichero robots.txt (anexado) se indica :
 
 `Allow: /home/index/offer.asp`
 
-Google nos dice que este site tiene mas de 6.6 millones de links.
+Cómo comentario, Google nos dice que este site tiene mas de 6.6 millones de links.
 
 
 Punto 2
@@ -24,7 +25,7 @@ Esquema ....
 Punto 5
 
 Tabla con los siguientes campos : 
-(la idea es extraer todos los pcon scrip osibles ... )
+(la idea es extraer todos los datos posibles)
 
  * Fecha extracción datos
  * Precio: PVP de vehículo al contado
@@ -39,7 +40,7 @@ Tabla con los siguientes campos :
  * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
  * Link directo a anuncio.   
 
-Periodo de extracción de datos semanal ...?
+Periodo de extracción de datos semanal.
 
 Método de extracción con script de Python y almacenamiento local en ficheros csv.
 
@@ -72,8 +73,7 @@ La consulta 'whois' a esta web, no nos proporciona información.
 
 Punto 7
 
-Nos permite ver cuántos vehículos y en qué rango de precios se mueven los semejantes al nuestro. 
-
-Esto nos permitirá saber en que rango de precios de venta se encuentra nuestro vehículo
+Nos permite tener información sobre vehículos semenjantes al nuestro y en qué rango de precios se mueven. 
+Esto nos permitirá saber cuanta oferta de ese modelo hay, en que rango de precios de venta se encuentra, en que zona hay mas o menos Oferta ....
 
 
