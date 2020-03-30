@@ -1,10 +1,14 @@
-Página de scraping https://www.autoscout24.es/
+
 
 ******Punto 1******
-****Contexto****
-El objetivo de esta práctica, es generar un fichero que contiene los datos de coches anunciados en una web de segundo mano, con el fin de aportar más información a un posible vendedor, sobre un modelo similar al que se requiere vender.
 
-Existen muchas Webs de compra/venta de vehículos; se ha elegido ésta, porque permite Web scraping. 
+****Contexto****
+El integrante del equipo, Toni Castro, estaba interesado en vender su actual coche y se le ocurrió realizar web scraping a una página de compra/venta de coches,con el objetivo decaptar los datos de vehículos similares y poder extraer información útil para su venta. 
+
+Por este motivo, el fin de presente práctica, es generar un fichero, que contiene los datos de coches anunciados en una web de segundo mano, para aportar información a un posible vendedor,siendo el input, el modelo del coche que se desea vender.
+
+Existen muchas Webs de compra/venta de vehículos; se ha elegido la página  https://www.autoscout24.es/, porque permite Web scraping. 
+
 En su fichero robots.txt (anexado) se indica :
 
 `Allow: /home/index/offer.asp`
@@ -12,9 +16,9 @@ En su fichero robots.txt (anexado) se indica :
 Cómo comentario, Google nos dice que este site tiene mas de 6.6 millones de links.
 
 
-Punto 2
+**Punto 2**
 
-Título Dataset: Precios de venta de coches de un modelo/versión concreta
+Título Dataset: Características de venta de coches de un modelo/versión concreta
 
 Punto 3
 
