@@ -25,7 +25,7 @@ Características de venta de coches de un modelo/versión concreta
 
 ## Punto 3
 
-Descripcion del dataset### 
+### Descripcion del dataset
 
 Listado de atributos de vehículos anunciados para su venta, a partir de parámetros de entrada: marca/modelo/versión.
 
