@@ -1,8 +1,9 @@
 
 
-******Punto 1******
+## Punto 1
 
-****Contexto****
+### Contexto
+
 El integrante del equipo, Toni Castro, estaba interesado en vender su actual coche y se le ocurrió realizar web scraping a una página de compra/venta de coches,con el objetivo decaptar los datos de vehículos similares y poder extraer información útil para su venta. 
 
 Por este motivo, el fin de presente práctica, es generar un fichero, que contiene los datos de coches anunciados en una web de segundo mano, para aportar información a un posible vendedor,siendo el input, el modelo del coche que se desea vender.
@@ -16,22 +17,28 @@ En su fichero robots.txt (anexado) se indica :
 Cómo comentario, Google nos dice que este site tiene mas de 6.6 millones de links.
 
 
-**Punto 2**
+## Punto 1 
 
-Título Dataset: Características de venta de coches de un modelo/versión concreta
+### Título Dataset
 
-Punto 3
+Características de venta de coches de un modelo/versión concreta
+
+## Punto 3
 
 Listado de vehículos a partir de parámetros de entrada: marca/modelo/versión.
 
-Punto 4 
+## Punto 4 
 
-Esquema ....
+### Esquema
+El esquema se realizará en la entrega final de la práctica
 
-Punto 5
+## Punto 5
 
-Tabla con los siguientes campos : 
-(la idea es extraer todos los datos posibles)
+### Contenido
+
+La idea es extraer todos los datos relevantes para una futura venta del vehículo 
+
+Se generará un fichero .csv con los siguientes campos: 
 
  * Fecha extracción datos
  * Precio: PVP de vehículo al contado
@@ -46,11 +53,13 @@ Tabla con los siguientes campos :
  * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
  * Link directo a anuncio.   
 
-Periodo de extracción de datos semanal.
+Periocidad de extracción: semanal.
 
-Método de extracción con script de Python y almacenamiento local en ficheros csv.
+Método de extracción: Script de Python y almacenamiento local en ficheros csv.
 
-Punto 6
+## Punto 6
+
+### Agradecimientos
 
 La consulta 'whois' a esta web, no nos proporciona información.
 
@@ -77,7 +86,7 @@ La consulta 'whois' a esta web, no nos proporciona información.
 }`
 
 
-Punto 7
+## Punto 7
 
 Nos permite tener información sobre vehículos semenjantes al nuestro y en qué rango de precios se mueven. 
 Esto nos permitirá saber cuanta oferta de ese modelo hay, en que rango de precios de venta se encuentra, en que zona hay mas o menos Oferta ....
