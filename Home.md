@@ -21,13 +21,13 @@ Cómo comentario, Google nos dice que este site tiene mas de 6.6 millones de lin
 
 ### Título Dataset
 
-Características de venta de coches de un modelo/versión concreta
+Datos_coches_ventas.csv
 
 ## Punto 3
 
 ### Descripcion del dataset
 
-Listado de atributos de vehículos anunciados para su venta, a partir de parámetros de entrada: marca/modelo/versión.
+Listado de atributos de vehículos anunciados para su venta, a partir de parámetros de entrada: marca/modelo/año/versión.
 
 ## Punto 4 
 
@@ -50,10 +50,9 @@ Se generará un fichero .csv con los siguientes campos:
 * Versión: Versión detallada del vehículo
 * Combustible: Gasolina, diésel, eléctrico 
 * **Kilómetros**: Kilómetros recorridos
-* Tipo vendedor: Particular o privado
 * Origen: Lugar donde se encuentra el vehículo
 * Tipo estado vehículo: Ocasión, seminuevo, clasico, Demostración   
-* Link directo a anuncio.   
+  
 
 Los datos marcados en negrita serán los mínimos necesarios para realizar el estudio.
 
