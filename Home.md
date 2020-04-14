@@ -1,1 +1,1 @@
-En el Readme se describe la entrega de la práctia
+Práctica 1
